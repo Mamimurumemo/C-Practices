@@ -1,6 +1,5 @@
 #include <stdio.h>
 
-<<<<<<< HEAD
 typedef char string[50] ;
 typedef char initials[3] ;
 
@@ -26,10 +25,3 @@ int main(){
 
     return 0;
 }
-=======
-int main(){
-
-printf("this is a test");
-return 0;
-}
->>>>>>> abb7d59bcf6bb91048ea793a4e502d4f7da3f081
